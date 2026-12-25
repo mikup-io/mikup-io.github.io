@@ -11,7 +11,7 @@ Vedremo all'inizio qualche slide teorica per fissare i concetti fondanti per poi
 
 > Per capire il modello dati di Mikup partiamo dal suo elemento fondamentale: `Obj`.
 >
-> Un `Obj` è un nodo che descrive una parte dell’informazione. Ha un nome e, eventualmente, una descrizione; può dichiarare un tipo, contenere attributi e avere proprietà associate.
+> Un `Obj` è un nodo che descrive una parte dell’informazione. Ha un nome e, eventualmente, una descrizione; può dichiarare un tipo, contenere attributi e avere **proprietà** associate.
 >
 > La caratteristica importante è che questo stesso elemento viene utilizzato a ogni livello: può rappresentare lo schema principale, un suo attributo oppure lo schema delle proprietà.
 >
