@@ -12,7 +12,7 @@ const SCENES = SCENE_META.map(scene => scene.render);
 const TITLES = SCENE_META.map(scene => scene.title);
 const sceneSeed = id => [...id].reduce((value, char) => Math.imul(value ^ char.charCodeAt(0), 16777619) >>> 0, 2166136261);
 /* ---------- clock & tweens (pausable, speed-aware) ---------- */
-let paused=false, speed=presentation.player.speed ?? 3, vt=0, last=performance.now();
+let paused=false, speed=presentation.player.speed ?? 5, vt=0, last=performance.now();
 let elapsed=0, clockOn=false, lastSec=-1;
 const tweens = new Set();
 function loop(t){
@@ -223,7 +223,7 @@ function setManual(v){
   if(!v && advanceRes){ const r = advanceRes; advanceRes = null; r(true); }
   showBar();
 }
-setManual(presentation.player.manual ?? false);
+setManual(presentation.player.manual ?? true);
 manualChk.addEventListener('change', () => setManual(manualChk.checked));
 document.getElementById('mfStartChk').addEventListener('change', e => { mfStart = e.target.checked; buildOrder(); });
 document.getElementById('mfEndChk').addEventListener('change', e => { mfEnd = e.target.checked; buildOrder(); });
